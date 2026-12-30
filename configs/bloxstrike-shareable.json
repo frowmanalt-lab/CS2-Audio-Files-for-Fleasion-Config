@@ -1,0 +1,1068 @@
+{
+  "replacement_rules": [
+    {
+      "name": "AK-47 CS2 Shoot 1",
+      "replace_ids": [
+        92989811154380
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ak47-01-8436247a2058.wav"
+    },
+    {
+      "name": "M4A4 CS2 Shoot 1",
+      "replace_ids": [
+        126319361427070
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-04-06ffb500865d.wav"
+    },
+    {
+      "name": "M4A4 CS2 Shoot 2",
+      "replace_ids": [
+        125464268642275
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-02-c1bd207d5271.wav"
+    },
+    {
+      "name": "M4A4 CS2 Shoot 3",
+      "replace_ids": [
+        138222235535650
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-03-91d9ff1415ff.wav"
+    },
+    {
+      "name": "M4A4 CS2 Mag Out",
+      "replace_ids": [
+        119494518453392
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-clipout-918e940fcc27.mp3"
+    },
+    {
+      "name": "M4A4 CS2 Mag In",
+      "replace_ids": [
+        134197688384919
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/untitled-78dde76ac128.wav"
+    },
+    {
+      "name": "M4A4 CS2 Tap",
+      "replace_ids": [
+        91264677067592
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-cliphit-6f4c1e25b670.wav"
+    },
+    {
+      "name": "M4A4 CS2 Bolt Release",
+      "replace_ids": [
+        82345847149119
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-boltforward-94436645359d.mp3"
+    },
+    {
+      "name": "M4A4 CS2 Bolt Pull",
+      "replace_ids": [
+        99852757469810
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-boltback-0ca4fec088b0.mp3"
+    },
+    {
+      "name": "AK-47 CS2 Shoot 2",
+      "replace_ids": [
+        92943704247952
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ak47-02-1e92db24a9c3.wav"
+    },
+    {
+      "name": "AK-47 CS2 Mag Out",
+      "replace_ids": [
+        105895740050720
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ak47-clipout-01-806c09d2baf2.wav"
+    },
+    {
+      "name": "AK-47 CS2 Mag In",
+      "replace_ids": [
+        99110846823726
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ak47-addammo-02-2af508f67ae5.wav"
+    },
+    {
+      "name": "AK-47 CS2 Bolt",
+      "replace_ids": [
+        84356538600576
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ak47-boltpull-01-0eeef951b373.wav"
+    },
+    {
+      "name": "AWP CS2 Shoot",
+      "replace_ids": [
+        75969953466902
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-01-0946aae0591f.wav"
+    },
+    {
+      "name": "AWP CS2 Mag Out",
+      "replace_ids": [
+        82629690706318
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-clipout-822eb15652b2.mp3"
+    },
+    {
+      "name": "AWP CS2 Mag In",
+      "replace_ids": [
+        119166747433534
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-clipin-26002ca5d692.mp3"
+    },
+    {
+      "name": "AWP CS2 Mag Tap",
+      "replace_ids": [
+        96661102024055
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-cliphit-f9451cefa087.mp3"
+    },
+    {
+      "name": "AWP CS2 Bolt Back",
+      "replace_ids": [
+        112869813289892
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-boltback-b92c4e807bd3.wav"
+    },
+    {
+      "name": "AWP CS2 Bolt Forward",
+      "replace_ids": [
+        117097054023518
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-boltforward-d3978b90e2a7.wav"
+    },
+    {
+      "name": "AWP CS2 Draw",
+      "replace_ids": [
+        122730633571709
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/awp-draw-1efb39a5263f.wav"
+    },
+    {
+      "name": "AWP CS2 Zoom",
+      "replace_ids": [
+        74482956854085
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/zoom-4c13702d8499.wav"
+    },
+    {
+      "name": "AUG CS2 Shoot",
+      "replace_ids": [
+        110239422771918
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-01-442387e7c445.wav"
+    },
+    {
+      "name": "AUG CS2 Mag Out",
+      "replace_ids": [
+        113134515321338
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-clipout-a9c5d0c086fe.mp3"
+    },
+    {
+      "name": "AUG CS2 Mag In",
+      "replace_ids": [
+        117121194499994
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-clipin-cbb7cdf41755.mp3"
+    },
+    {
+      "name": "AUG CS2 Tap",
+      "replace_ids": [
+        133614806361216
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-cliphit-1b5145aa1638.mp3"
+    },
+    {
+      "name": "AUG CS2 Bolt Pull",
+      "replace_ids": [
+        80842335543779
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-boltpull-3edd7000f063.mp3"
+    },
+    {
+      "name": "AUG CS2 Bolt Release",
+      "replace_ids": [
+        122184930621285
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-boltrelease-b8980891d1dd.mp3"
+    },
+    {
+      "name": "AUG CS2 Equip",
+      "replace_ids": [
+        130930590102592
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/aug-draw-54e17d855f85.mp3"
+    },
+    {
+      "name": "FAMAS CS2 Shoot",
+      "replace_ids": [
+        100717486977524
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-01-96426294817b.wav"
+    },
+    {
+      "name": "FAMAS CS2 Mag Out",
+      "replace_ids": [
+        87491031818475
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-clipout-07225dd762f7.wav"
+    },
+    {
+      "name": "FAMAS CS2 Mag In",
+      "replace_ids": [
+        94946391444484
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-magin-78fe783d0997.wav"
+    },
+    {
+      "name": "FAMAS CS2 Tap",
+      "replace_ids": [
+        81453331638041
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-cliphit-43339b949029.mp3"
+    },
+    {
+      "name": "FAMAS CS2 Bolt Back",
+      "replace_ids": [
+        116523016553161
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-boltback-f06a73c59a93.wav"
+    },
+    {
+      "name": "FAMAS CS2 Bolt Forward",
+      "replace_ids": [
+        100856467348108
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-boltforward-29ed3b506460.wav"
+    },
+    {
+      "name": "FAMAS CS2 Equip",
+      "replace_ids": [
+        119520085561418
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/famas-draw-76652a3969de.wav"
+    },
+    {
+      "name": "Galil AR CS2 Shoot 1",
+      "replace_ids": [
+        79032793562410
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-01-0500c68f4507.wav"
+    },
+    {
+      "name": "Galil AR CS2 Shoot 2",
+      "replace_ids": [
+        116883869613039
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-02-772553b23179.wav"
+    },
+    {
+      "name": "Galil AR CS2 Mag Out",
+      "replace_ids": [
+        135126098875969
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-clipout-048186659aae.mp3"
+    },
+    {
+      "name": "Galil AR CS2 Mag In",
+      "replace_ids": [
+        127195596080257
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-clipin-8bcdd4ead707.wav"
+    },
+    {
+      "name": "Galil AR CS2 Bolt Back",
+      "replace_ids": [
+        128995898238398
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-boltback-ca432b5cfcc1.wav"
+    },
+    {
+      "name": "Galil AR CS2 Bolt Forward",
+      "replace_ids": [
+        86207494187133
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-boltforward-75e6594799b6.wav"
+    },
+    {
+      "name": "Galil AR CS2 Equip",
+      "replace_ids": [
+        86979896741106
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/galil-draw-12d246011460.mp3"
+    },
+    {
+      "name": "M4A1-S CS2 Shoot 1",
+      "replace_ids": [
+        117542557483233
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-silencer-01-4c22525d88f7.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Shoot 2",
+      "replace_ids": [
+        116364395989356
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-silencer-01-4c22525d88f7.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Shoot 3",
+      "replace_ids": [
+        127725102975490
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-silencer-01-4c22525d88f7.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Mag Out",
+      "replace_ids": [
+        84015120470159
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-clipout-918e940fcc27.mp3"
+    },
+    {
+      "name": "M4A1-S CS2 Mag In",
+      "replace_ids": [
+        83294326888389
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/untitled-78dde76ac128.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Tap",
+      "replace_ids": [
+        130631500468797
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-cliphit-6f4c1e25b670.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Equip",
+      "replace_ids": [
+        121824600078625
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-draw-1402359fa7ac.mp3"
+    },
+    {
+      "name": "M4A1-S CS2 Bolt Pull",
+      "replace_ids": [
+        112825283651370
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-silencer-boltforward-f0a76c092e87.wav"
+    },
+    {
+      "name": "M4A1-S CS2 Bolt Release",
+      "replace_ids": [
+        80470576683196
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-silencer-boltback-3cf7c1b005d2.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Shoot 1",
+      "replace_ids": [
+        91532813641152
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/deagle-01-0f9db14c2cbf.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Shoot 2",
+      "replace_ids": [
+        122404937915296
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/deagle-02-989c0091661c.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Shoot 3",
+      "replace_ids": [
+        127227371619829
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/deagle-01-0f9db14c2cbf.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Mag Out",
+      "replace_ids": [
+        99647482504735
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/de-clipout-cc96418dcca6.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Mag In",
+      "replace_ids": [
+        70470472513875
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/de-clipin-60cbe54f1a3a.mp3"
+    },
+    {
+      "name": "Desert Eagle CS2 Equip",
+      "replace_ids": [
+        86503300838704
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/de-draw-1557cd15a55a.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Bolt Back",
+      "replace_ids": [
+        137518751564193
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/de-slideback-96fe70982e45.wav"
+    },
+    {
+      "name": "Desert Eagle CS2 Bolt Forward",
+      "replace_ids": [
+        103402336192166
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/de-slideforward-d55b6afbac0d.wav"
+    },
+    {
+      "name": "Glock-18 CS2 Shoot",
+      "replace_ids": [
+        129263398905118
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/glock-01-0f218ff2bba4.wav"
+    },
+    {
+      "name": "Glock-18 CS2 Mag Out",
+      "replace_ids": [
+        138329781819375
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/glock-clipout-955e94bc3c46.wav"
+    },
+    {
+      "name": "Glock-18 CS2 Mag In",
+      "replace_ids": [
+        86741480729826
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/glock-clipin-4dba56f37c60.wav"
+    },
+    {
+      "name": "Glock-18 CS2 Equip",
+      "replace_ids": [
+        116721189534177
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/glock-draw-2efb94c10b6f.wav"
+    },
+    {
+      "name": "Glock-18 CS2 Bolt",
+      "replace_ids": [
+        131792395124469
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/glock-bolt-76f65259161c.wav"
+    },
+    {
+      "name": "USP-S Shoot",
+      "replace_ids": [
+        91670240864405
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/usp-03-2d323cdfe7bd.wav"
+    },
+    {
+      "name": "USP-S CS2 Mag Out",
+      "replace_ids": [
+        90969598010170
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/usp-clipout-01-00839faeb668.mp3"
+    },
+    {
+      "name": "USP-S CS2 Mag In",
+      "replace_ids": [
+        98755126356947
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/usp-clipin-02-9ae45e4049a0.mp3"
+    },
+    {
+      "name": "USP-S CS2 Bolt",
+      "replace_ids": [
+        108732491364154
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/usp-bolt-8bd84f5ab6b5.wav"
+    },
+    {
+      "name": "CS2 Bomb Planted",
+      "replace_ids": [
+        108771688148602
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/bomb-planted-csspy-com-7dbacfc3ec12.mp3"
+    },
+    {
+      "name": "CS2 Bomb Defused",
+      "replace_ids": [
+        129335569065669
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/bomb-defused-csspy-com-1-a10a54e3d85a.mp3"
+    },
+    {
+      "name": "CS2 Counter Terrorists WIn",
+      "replace_ids": [
+        122096021663409
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/zvuk-iz-igry-kontr-strayk-conter-terrorist-win-hugesounds-com-c89c349fbd50.mp3"
+    },
+    {
+      "name": "CS2 Terrorists Win",
+      "replace_ids": [
+        107650241796316
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/zvuk-kogda-terroristy-pobedili-v-igre-counter-strike-hugesounds-com-90f335c1c2e7.mp3"
+    },
+    {
+      "name": "Scout CS2 Shoot",
+      "replace_ids": [
+        112272409157787
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-01-6a7760099e33.wav"
+    },
+    {
+      "name": "Scout CS2 Bolt Pull",
+      "replace_ids": [
+        90890357500954
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltforward-10fa9f032a3f.mp3"
+    },
+    {
+      "name": "Scout CS2 Bolt Release",
+      "replace_ids": [
+        84102205569613
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltback-4f053e922f2a.mp3"
+    },
+    {
+      "name": "Five-seveN CS2 Shoot",
+      "replace_ids": [
+        128045874478319
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/fiveseven-01-5f68c8bfeeb0.wav"
+    },
+    {
+      "name": "P250 CS2 Shoot",
+      "replace_ids": [
+        100225770022841,
+        76440830342091,
+        138229305980862
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/p250-01-517f227b970b.wav"
+    },
+    {
+      "name": "P250 CS2 Mag In",
+      "replace_ids": [
+        105930474330348
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/p250-magin-f4d0ab26a464.wav"
+    },
+    {
+      "name": "P250 Mag Out",
+      "replace_ids": [
+        75754279571597
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/p250-clipout-baf21ae4c638.wav"
+    },
+    {
+      "name": "P250 CS2 Bolt Back",
+      "replace_ids": [
+        101919465697538
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/p250-slideback-c828b12b05ca.wav"
+    },
+    {
+      "name": "P250 CS2 Bolt Release",
+      "replace_ids": [
+        99838285848419
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/p250-sliderelease-74123bfd66d8.wav"
+    },
+    {
+      "name": "Tec-9 CS2 Shoot",
+      "replace_ids": [
+        123132765185429
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/tec9-02-70f8b6f102c7.wav"
+    },
+    {
+      "name": "Tec-9 CS2 Mag In",
+      "replace_ids": [
+        90847392056314
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/tec9-magin-9942a20add0f.wav"
+    },
+    {
+      "name": "Tec-9 CS2 Mag Out",
+      "replace_ids": [
+        93579794390629
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/tec9-clipout-f72903ded463.wav"
+    },
+    {
+      "name": "Tec-9 CS2 Bolt Back",
+      "replace_ids": [
+        131178482210804
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/tec9-boltpull-a384ca40b308.wav"
+    },
+    {
+      "name": "Tec-9 CS2 Bolt Release",
+      "replace_ids": [
+        131178482210804
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/tec9-boltrelease-cfa117b73e50.wav"
+    },
+    {
+      "name": "Krieg CS2 Shoot 1",
+      "replace_ids": [
+        130554583484724
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/sg556-01-d250f15c4245.wav"
+    },
+    {
+      "name": "Krieg CS2 Shoot 2",
+      "replace_ids": [
+        72722920866979
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/sg556-02-fe0e9fd56fc0.wav"
+    },
+    {
+      "name": "Krieg CS2 Mag Out",
+      "replace_ids": [
+        133928408144506
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/sg556-clipout-e1503ebb7c02.mp3"
+    },
+    {
+      "name": "Krieg CS2 Bolt Pull",
+      "replace_ids": [
+        85820586372381
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/sg556-boltback-b410796f10ff.mp3"
+    },
+    {
+      "name": "Krieg CS2 Bolt Release",
+      "replace_ids": [
+        85820586372381
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/sg556-boltforward-3cac100880f0.wav"
+    },
+    {
+      "name": "MP9 CS2 Mag In",
+      "replace_ids": [
+        116011180822245
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/mp9-magin-23def2155fbc.wav"
+    },
+    {
+      "name": "MP9 CS2 Bolt Back Converted MP7",
+      "replace_ids": [
+        87332350712194
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/mp7-slideback-4447c7a5718c.wav"
+    },
+    {
+      "name": "MP9 CS2 Bolt Forward Converted MP7",
+      "replace_ids": [
+        122609602711596
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/mp7-slideforward-f6a42d6505df.wav"
+    },
+    {
+      "name": "MP9 CS2 Shoot",
+      "replace_ids": [
+        116767970332192
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/mp9-01-85bfc11bc829.wav"
+    },
+    {
+      "name": "MP9 CS2 Mag Out",
+      "replace_ids": [
+        96352786063360
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/mp9-clipout-99b4e1393447.mp3"
+    },
+    {
+      "name": "CT Smoke",
+      "replace_ids": [
+        135379143040468
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-smoke03-7adca0c7f1e3.wav"
+    },
+    {
+      "name": "CT Smoke 1",
+      "replace_ids": [
+        84285453336239
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-smoke01-895b279dbc99.wav"
+    },
+    {
+      "name": "CT Flashbang",
+      "replace_ids": [
+        91021017124685
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-flashbang03-e97201ad7d5d.wav"
+    },
+    {
+      "name": "CT Flashbang 1",
+      "replace_ids": [
+        104534030742266
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-flashbang02-d5f507305501.wav"
+    },
+    {
+      "name": "CT HE Grenade",
+      "replace_ids": [
+        115884192706975
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-grenade05-aaacacd49d46.wav"
+    },
+    {
+      "name": "CT HE Grenade 1",
+      "replace_ids": [
+        126592229993563
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-grenade01-0c61f8a7480f.wav"
+    },
+    {
+      "name": "CT Molotov",
+      "replace_ids": [
+        83666590558608
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-molotov04-20440c36bd5d.wav"
+    },
+    {
+      "name": "CT Molotov 1",
+      "replace_ids": [
+        118084208137962
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-molotov01-2ba9f31d2e7b.wav"
+    },
+    {
+      "name": "CT Decoy",
+      "replace_ids": [
+        97340126821311
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-decoy03-a3dda5fb5f0f.wav"
+    },
+    {
+      "name": "CT Decoy 1",
+      "replace_ids": [
+        88715148224021
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ct-decoy02-bb4c78395875.wav"
+    },
+    {
+      "name": "T Planting",
+      "replace_ids": [
+        115140779482842
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/goingtoplantbomb03-9f144ca5a3d4.wav"
+    },
+    {
+      "name": "T Planting 1",
+      "replace_ids": [
+        88634080120233
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/goingtoplantbomb02-a04dc53528ea.wav"
+    },
+    {
+      "name": "T Smoke",
+      "replace_ids": [
+        135058881646144
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-smoke01-bb7fa2823fb9.wav"
+    },
+    {
+      "name": "T Smoke 1",
+      "replace_ids": [
+        86027329305419
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-smoke03-9878d213a8e7.wav"
+    },
+    {
+      "name": "T Flashbang",
+      "replace_ids": [
+        100233273666271
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-flashbang03-de6b40d3c516.wav"
+    },
+    {
+      "name": "T Flashbang 1",
+      "replace_ids": [
+        98456275706455
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-flashbang02-2914a6cf3946.wav"
+    },
+    {
+      "name": "T Grenade",
+      "replace_ids": [
+        111954056952523
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-grenade04-059f1319c35c.wav"
+    },
+    {
+      "name": "T Grenade 1",
+      "replace_ids": [
+        128099708243009
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-grenade05-a97b4c13b7a4.wav"
+    },
+    {
+      "name": "T Molotov",
+      "replace_ids": [
+        95908032396502
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-molotov03-a5b1f766eb82.wav"
+    },
+    {
+      "name": "T Molotov 1",
+      "replace_ids": [
+        84829160150572
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-molotov02-d4a6230f7dab.wav"
+    },
+    {
+      "name": "T Decoy",
+      "replace_ids": [
+        120361810997490
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-decoy03-0629b3a88cd4.wav"
+    },
+    {
+      "name": "T Decoy 1",
+      "replace_ids": [
+        71431959853004
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-decoy02-44fd484b8a09.wav"
+    }
+  ]
+}
