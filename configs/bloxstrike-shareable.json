@@ -12,25 +12,16 @@
     {
       "name": "M4A4 CS2 Shoot 1",
       "replace_ids": [
-        126319361427070
+        123118360474955
       ],
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-04-06ffb500865d.wav"
     },
     {
-      "name": "M4A4 CS2 Shoot 2",
-      "replace_ids": [
-        125464268642275
-      ],
-      "mode": "cdn",
-      "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-02-c1bd207d5271.wav"
-    },
-    {
       "name": "M4A4 CS2 Shoot 3",
       "replace_ids": [
-        138222235535650
+        87048948830319
       ],
       "mode": "cdn",
       "enabled": true,
@@ -39,7 +30,7 @@
     {
       "name": "M4A4 CS2 Mag Out",
       "replace_ids": [
-        119494518453392
+        84697199081304
       ],
       "mode": "cdn",
       "enabled": true,
@@ -48,7 +39,7 @@
     {
       "name": "M4A4 CS2 Mag In",
       "replace_ids": [
-        134197688384919
+        117713607717356
       ],
       "mode": "cdn",
       "enabled": true,
@@ -66,7 +57,7 @@
     {
       "name": "M4A4 CS2 Bolt Release",
       "replace_ids": [
-        82345847149119
+        92968387066818
       ],
       "mode": "cdn",
       "enabled": true,
@@ -664,7 +655,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltforward-10fa9f032a3f.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltback-4f053e922f2a.mp3"
     },
     {
       "name": "Scout CS2 Bolt Release",
@@ -673,7 +664,7 @@
       ],
       "mode": "cdn",
       "enabled": true,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltback-4f053e922f2a.mp3"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/ssg08-boltforward-10fa9f032a3f.mp3"
     },
     {
       "name": "Five-seveN CS2 Shoot",
@@ -1063,6 +1054,15 @@
       "mode": "cdn",
       "enabled": true,
       "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/t-decoy02-44fd484b8a09.wav"
+    },
+    {
+      "name": "M4A4 CS2 Fire 2",
+      "replace_ids": [
+        70902707285906
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/frowmanalt-lab/CS2-Audio-Files-for-Fleasion-Config@main/audio/m4a1-02-c1bd207d5271.wav"
     }
   ]
 }
